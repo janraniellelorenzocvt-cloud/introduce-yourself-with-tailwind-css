@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janget | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#131313', // 60
+                        secondary: '#2f27ce', // 30
+                        accent: '#433bff', // 10
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "url('Hero.jpg')",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-primary text-gray-300 font-sans"> <header id="home" class="relative min-h-screen bg-hero-pattern bg-cover bg-center overflow-x-hidden">
+        <div class="absolute inset-0 bg-slate-950/85 z-10"></div>
+        <div class="relative z-20 min-h-screen flex flex-col px-6 py-4 md:px-12 md:py-6 text-white">
+            <nav class="flex justify-between items-center w-full py-4 border-b border-accent/20">
+                <div class="text-2xl font-bold tracking-tighter">JANGET</div>
+                <div class="space-x-8 hidden md:flex text-sm uppercase tracking-widest">
+                    <a href="#home" class="hover:text-accent transition">Home</a>
+                    <a href="#music" class="hover:text-accent transition">Music</a>
+                    <a href="#travel" class="hover:text-accent transition">Travel</a>
+                </div>
+            </nav>
+
+            <main class="flex-grow flex flex-col items-start justify-center max-w-4xl">
+                <h1 class="text-6xl md:text-8xl font-black mb-1 leading-none tracking-tight">JANGET</h1>
+                <p class="text-xl md:text-2xl font-light tracking-widest text-accent uppercase mb-10">Designer & Programmer</p>
+
+                <div id="about" class="bg-secondary/10 backdrop-blur-sm p-6 rounded-xl border border-accent/20 max-w-2xl">
+                    <p class="text-lg leading-relaxed mb-4 text-gray-200">
+                        I am an aspiring AI & web developer and a designer. I also love doing arts in unique mediums like PowerPoint, programming, or other stuff. 
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-200">
+                        I love pushing the limits of different programs or machines to help of the advancement of our technology. 
+                    </p>
+                </div>
+            </main>
+        </div>
+    </header>
+
+    <section id="music" class="py-24 px-8 bg-primary">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-white border-l-4 border-secondary pl-4 uppercase tracking-tighter">Music Love</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <div class="flex flex-col group">
+                    <div class="aspect-square rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-md">
+                        <img src="beautiful_things.png" alt="Beautiful Things" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-lg leading-tight text-white">Beautiful Things</h3>
+                    <p class="text-gray-500 text-sm mb-3">Benson Boone</p>
+                    <a href="https://open.spotify.com/album/29aSKB1qPEbN0Qf9OPSQpw?si=pfGXyAfzQHqIgWAepUtrng" class="flex items-center text-accent font-semibold text-sm hover:underline">
+                        <span class="mr-2">▶</span> Play on Spotify
+                    </a>
+                </div>
+
+                <div class="flex flex-col group">
+                    <div class="aspect-square rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-md">
+                        <img src="raining_in_manila.png" alt="Raining in Manila" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-lg leading-tight text-white">Raining in Manila</h3>
+                    <p class="text-gray-500 text-sm mb-3">Lola Amour</p>
+                    <a href="https://open.spotify.com/album/3F0QPdZE5LgQuJgSpiWsvy?si=gd0GLRg9Sji5b4fr_cY_rw" class="flex items-center text-accent font-semibold text-sm hover:underline">
+                        <span class="mr-2">▶</span> Play on Spotify
+                    </a>
+                </div>
+
+                <div class="flex flex-col group">
+                    <div class="aspect-square rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-md">
+                        <img src="mysteryoso.png" alt="Mysteryoso" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-lg leading-tight text-white">Mysteryoso</h3>
+                    <p class="text-gray-500 text-sm mb-3">Cup of Joe</p>
+                    <a href="https://open.spotify.com/album/6BqP9dOpxUGa7gCunYMw9a?si=OcMrzeU6QAmoFx0UCflRrw" class="flex items-center text-accent font-semibold text-sm hover:underline">
+                        <span class="mr-2">▶</span> Play on Spotify
+                    </a>
+                </div>
+
+                <div class="flex flex-col group">
+                    <div class="aspect-square rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-md">
+                        <img src="7years.png" alt="7 Years" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-lg leading-tight text-white">7 Years</h3>
+                    <p class="text-gray-500 text-sm mb-3">Lukas Graham</p>
+                    <a href="https://open.spotify.com/track/5kqIPrATaCc2LqxVWzQGbk?si=6ee112ba51164b51" class="flex items-center text-accent font-semibold text-sm hover:underline">
+                        <span class="mr-2">▶</span> Play on Spotify
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="travel" class="py-24 px-8 bg-secondary text-white">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 items-center">
+            
+            <div class="w-full lg:w-1/2 grid grid-cols-2 grid-rows-2 gap-4 h-[500px]">
+                <div class="row-span-2 overflow-hidden rounded-2xl border border-accent/30 shadow-2xl">
+                    <img src="Iceland.jpg" alt="Skógafoss, Iceland" class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                </div>
+                <div class="overflow-hidden rounded-2xl border border-accent/30 shadow-2xl">
+                    <img src="France.jpg" alt="Paris, France" class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                </div>
+                <div class="overflow-hidden rounded-2xl border border-accent/30 shadow-2xl">
+                    <img src="Phil.jpg" alt="Las Casas, Philippines" class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 space-y-6">
+                <h2 class="text-4xl font-black tracking-tight text-seconda">Places to Travel</h2>
+                
+                <div class="space-y-4 text-lg leading-relaxed opacity-90">
+                    <p class="font-semibold text-accent/90 italic">
+                        "I would love to go to places that are vintage looks, very historical, or places that had beautiful nature sights."
+                    </p>
+                    <p>
+                        My dream destinations reflect my passion for both design and history. From the historic cobblestones of <strong>Las Casas Filipinas</strong> to the iconic architecture of <strong>Paris</strong>, and the raw, powerful nature of <strong>Skógafoss</strong> waterfall in Iceland.
+                    </p>
+                </div>
+
+                <div class="pt-6">
+                    <a href="#home" class="inline-block px-8 py-3 bg-accent hover:bg-white hover:text-secondary font-bold rounded-lg transition duration-300 shadow-lg shadow-accent/20">
+                        Back to Top
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20 bg-primary text-center">
+        <div class="max-w-4xl mx-auto px-8">
+            <h2 class="text-sm font-bold text-accent uppercase tracking-[0.3em] mb-4">Quote of My Life</h2>
+            <div class="relative">
+                <span class="text-9xl absolute -top-12 left-0 text-white/5 font-serif">“</span>
+                <p class="text-4xl md:text-5xl font-black text-white relative z-10 leading-tight">
+                    If there's a Will there's a Way. 
+                </p>
+                <span class="text-9xl absolute -bottom-24 right-0 text-white/5 font-serif">”</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary py-10 text-center border-t border-white/10">
+        <p class="text-gray-500 text-sm"> Janget Tailwind CSS </p>
+    </footer>
+
+</body>
+</html>
